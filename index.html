@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f4ef"><title>My Vocabulary</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Hiragino Sans","Noto Sans",sans-serif;color:#252d2b;background:#f5f4ef;font-synthesis:none;--ink:#252d2b;--muted:#737d77;--accent:#376b5b;--line:#e4e3dc}
+*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #83b6a5;outline-offset:3px}button:disabled{opacity:.45;cursor:default}[hidden]{display:none!important}
+.shell{max-width:760px;margin:auto;padding:0 22px 56px}.top{display:flex;justify-content:space-between;align-items:center;padding:28px 0 24px;gap:12px}.wordmark{font-size:14px;font-weight:700;letter-spacing:.045em;color:var(--accent);display:flex;align-items:center;gap:9px}.mark{width:26px;height:27px;display:grid;place-items:center;border-radius:7px 7px 7px 2px;background:var(--accent);color:#fff;font:italic 700 17px Georgia,serif}.top-actions{display:flex;gap:8px;align-items:center}.ghost{border:1px solid var(--line);background:transparent;border-radius:12px;padding:9px 13px;font-size:13px;font-weight:600}.primary{border:0;background:var(--accent);color:white;border-radius:12px;padding:11px 15px;font-weight:650;font-size:14px}.primary:hover{background:#285344}.section{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:10px 0 20px}.section h1{font-size:clamp(25px,6vw,36px);letter-spacing:-.045em;margin:0 0 7px;line-height:1.25;overflow-wrap:anywhere}.count{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}.select-wrap{margin-top:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.deck-select{min-width:0;max-width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 32px 10px 12px;color:var(--ink);font-size:14px}.tools{display:flex;gap:8px;align-items:center;margin:10px 0 18px;flex-wrap:wrap}.tools .ghost{color:var(--muted);padding:8px 12px}.cards{display:grid;gap:14px}.flash{width:100%;border:1px solid #e5e6e0;background:#fff;min-height:clamp(160px,45vw,200px);border-radius:19px;box-shadow:0 3px 0 rgba(41,48,40,.045);display:flex;align-items:center;justify-content:center;text-align:center;padding:33px 24px;font-weight:680;font-size:clamp(23px,6vw,31px);letter-spacing:-.025em;line-height:1.42;overflow-wrap:anywhere;white-space:pre-wrap;transition:background .16s,border-color .16s,transform .12s;color:#26302c;-webkit-tap-highlight-color:transparent;touch-action:manipulation}.flash:active{transform:scale(.985)}.flash.flipped{background:#e9f1e9;border-color:#d0dfd4;color:#325e50;font-size:clamp(20px,5.4vw,27px);font-weight:620}.empty{border:1px dashed #c9cec5;padding:45px 16px;text-align:center;border-radius:19px;color:var(--muted);font-size:14px}.toast{position:fixed;z-index:20;bottom:max(20px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:min(92vw,500px);background:#263c34;color:white;padding:13px 18px;border-radius:12px;font-size:14px;box-shadow:0 8px 24px #263c3426;text-align:center}
+dialog{width:min(92vw,520px);max-height:88dvh;overflow:auto;border:1px solid var(--line);border-radius:22px;padding:23px;color:var(--ink);background:#fff;box-shadow:0 20px 70px #23312a33}dialog::backdrop{background:#263a3155;backdrop-filter:blur(3px)}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.dialog-head h2{font-size:21px;margin:0;letter-spacing:-.025em}.close{background:#f0f1ed;border:0;border-radius:50%;height:34px;width:34px;font-size:22px;line-height:1}.field{display:grid;gap:7px;margin:14px 0;font-size:13px;font-weight:600}.field input,.field textarea{border:1px solid #d9ded7;border-radius:10px;padding:12px;width:100%;font-size:16px;background:#fafbf9;color:var(--ink)}.field textarea{min-height:140px;font:13px/1.6 ui-monospace,SFMono-Regular,monospace;resize:vertical}.file-btn{display:block;padding:16px 12px;border:1px dashed #a4b8aa;border-radius:12px;text-align:center;color:var(--accent);font-weight:650;cursor:pointer;background:#f6f9f5}.hint{font-size:12px;color:var(--muted);line-height:1.7;margin:8px 0}.preview{background:#f4f7f2;border-radius:12px;padding:12px 14px;margin:13px 0;color:#43584b;font-size:13px;line-height:1.6;overflow-wrap:anywhere}.error{color:#a52d32;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}.dialog-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}.full{width:100%}.cloud-info{font-size:14px;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}.cloud-info strong{color:var(--ink)}@media(min-width:600px){.shell{padding-top:12px}.cards{gap:17px}.flash{min-height:188px}}@media(max-width:390px){.shell{padding-left:15px;padding-right:15px}.top{padding-top:22px}.top-actions{gap:6px}.ghost,.primary{padding-left:10px;padding-right:10px}.wordmark{font-size:12px;gap:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><main class="shell">
+<header class="top"><div class="wordmark"><span class="mark" aria-hidden="true">v</span> My Vocabulary</div><div class="top-actions"><button id="cloudBtn" class="ghost">同期</button><button id="importBtn" class="primary">＋ JSON</button></div></header>
+<div class="select-wrap"><select id="deckSelect" class="deck-select" aria-label="単語帳を選択"></select></div>
+<section class="section"><div><h1 id="deckTitle">基本単語</h1><div class="count" id="count">0枚</div></div></section>
+<div class="tools"><button id="reset" class="ghost">表に戻す</button><button id="shuffle" class="ghost">シャッフル</button><button id="export" class="ghost">JSON保存</button></div>
+<div id="cards" class="cards"></div>
+</main>
+<dialog id="importDialog"><div class="dialog-head"><h2>単語帳を追加</h2><button class="close" type="button" data-close="importDialog" aria-label="閉じる">×</button></div>
+<label class="file-btn" for="file">JSONファイルを選択</label><input type="file" id="file" accept=".json,application/json" hidden>
+<label class="field">またはJSONを貼り付け<textarea id="json" placeholder='[{"english":"benefit","japanese":"利益、恩恵"}]'></textarea></label>
+<label class="field">単語帳の名前<input id="titleInput" maxlength="120" placeholder="例：for の使い方"></label><p class="hint">英語と日本語訳があるJSONを読み込めます。My Chunk Readerの検索結果にも対応しています。</p>
+<div id="preview" class="preview" hidden></div><div id="importError" class="error" role="alert"></div>
+<div class="dialog-actions"><button id="validate" class="ghost">確認</button><button id="saveDeck" class="primary">追加する</button></div></dialog>
+<dialog id="cloudDialog"><div class="dialog-head"><h2>クラウド同期</h2><button class="close" type="button" data-close="cloudDialog" aria-label="閉じる">×</button></div>
+<div id="authPanel"><p class="cloud-info">ログインすると、別のスマホやPCから同じ単語帳を開けます。ログインしなくても、この端末では使えます。</p>
+<label class="field">メールアドレス<input id="email" type="email" autocomplete="email"></label><label class="field">パスワード<input id="password" type="password" autocomplete="current-password" minlength="6"></label>
+<div class="dialog-actions"><button id="signup" class="ghost">新規登録</button><button id="login" class="primary">ログイン</button></div></div>
+<div id="syncPanel" hidden><p class="cloud-info" id="account"></p><p class="cloud-info">端末に保存した単語帳をクラウドに追加します。既存の単語帳は上書きしません。</p><div class="dialog-actions"><button id="logout" class="ghost">ログアウト</button><button id="sync" class="primary">同期する</button></div></div>
+<p id="cloudError" role="status" class="error"></p></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const URL_BASE="https://dqgjlhiollstaymtdxbg.supabase.co", API_KEY="sb_publishable_5HUTNHoRXxPRsJ2rL7HQrw_Z8expwby";
+const DECK_KEY="my-vocabulary.decks.v1",SESSION_KEY="my-vocabulary.session.v1";
+function readStorage(k,fallback){try{return JSON.parse(localStorage.getItem(k))??fallback}catch{return fallback}}
+function writeStorage(k,v){localStorage.setItem(k,JSON.stringify(v))}
+const sample={id:"sample",title:"基本単語（サンプル）",cards:[{english:"accept",japanese:"〜を受け入れる"},{english:"benefit",japanese:"利益、恩恵"},{english:"maintain",japanese:"〜を維持する"},{english:"a couple of",japanese:"2、3の、いくつかの"},{english:"available",japanese:"利用できる、入手できる"},{english:"submit a form",japanese:"用紙を提出する"}]};
+let localDecks=readStorage(DECK_KEY,[]),cloudDecks=[],session=readStorage(SESSION_KEY,null),active=localDecks[0]?.id||"sample",order=[],flipped=new Set(),timer, busy=false;
+function parseDeck(raw,customTitle="",filename=""){
+ const data=JSON.parse(raw);
+ let list=Array.isArray(data)?data:(data?.cards??data?.items??data?.words??data?.vocabulary??data?.chunks??data?.entries);
+ if(!list&&data&&typeof data==="object"&&!Array.isArray(data)&&Object.values(data).every(v=>typeof v==="string"))list=Object.entries(data);
+ if(!Array.isArray(list)||!list.length)throw Error("単語の配列（cards / items / words など）が見つかりません。");
+ if(list.length>3000)throw Error("1つの単語帳は3000枚までです。");
+ const str=v=>Array.isArray(v)&&v.every(x=>typeof x==="string")?v.join("、"):typeof v==="string"?v.trim():"";
+ const cards=list.map((v,i)=>{
+  let english,japanese;
+  if(Array.isArray(v)){[english,japanese]=v}else if(v&&typeof v==="object"){english=v.english??v.word??v.term??v.front??v.en??v.expression??v.phrase;japanese=v.japanese??v.meaning??v.translation??v.back??v.ja??v.definition??v.answer??v.meanings}
+  english=str(english);japanese=str(japanese);
+  if(!english||!japanese)throw Error((i+1)+"番目に英語または日本語訳がありません。");
+  if(english.length>2000||japanese.length>4000)throw Error((i+1)+"番目の文字数が上限を超えています。");
+  return {english,japanese};
+ });
+ const title=(customTitle.trim()||str(data?.title)||str(data?.name)||str(data?.query)||filename.replace(/\.json$/i,"")||"新しい単語帳").slice(0,120);
+ return {title,cards};
+}
+function decks(){const m=new Map(localDecks.map(d=>[d.id,d]));for(const d of cloudDecks)m.set(d.id,d);return [...m.values(),sample]}
+function current(){return decks().find(d=>d.id===active)||decks()[0]}
+function notice(msg){clearTimeout(timer);$("toast").textContent=msg;$("toast").hidden=false;timer=setTimeout(()=>$("toast").hidden=true,3000)}
+function renderDeck(reset=true){const d=current();active=d.id;$("deckSelect").replaceChildren(...decks().map(x=>{const o=document.createElement("option");o.value=x.id;o.textContent=x.title;o.selected=x.id===active;return o}));
+ $("deckTitle").textContent=d.title;$("count").textContent=d.cards.length+"枚";if(reset){order=d.cards.map((_,i)=>i);flipped.clear()}renderCards()}
+function renderCards(){const d=current(),container=$("cards");container.replaceChildren(...order.map(i=>{const c=d.cards[i],b=document.createElement("button");b.className="flash";b.type="button";const paint=()=>{const back=flipped.has(i);b.textContent=back?c.japanese:c.english;b.classList.toggle("flipped",back);b.setAttribute("aria-pressed",String(back));};paint();b.addEventListener("click",()=>{if(flipped.has(i))flipped.delete(i);else flipped.add(i);paint()});return b}))}
+$("deckSelect").onchange=()=>{active=$("deckSelect").value;renderDeck();window.scrollTo(0,0)};
+$("reset").onclick=()=>{flipped.clear();renderCards()};
+$("shuffle").onclick=()=>{for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}flipped.clear();renderCards();notice("シャッフルしました")};
+$("export").onclick=()=>{const d=current(),blob=new Blob([JSON.stringify({title:d.title,cards:d.cards},null,2)],{type:"application/json"}),a=document.createElement("a"),url=window.URL.createObjectURL(blob);a.href=url;a.download=d.title.replace(/[\\/:*?"<>|]/g,"_")+".json";a.click();setTimeout(()=>window.URL.revokeObjectURL(url),1000)};
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$(b.dataset.close).close());
+let fileName="";
+$("importBtn").onclick=()=>{$("json").value="";$("titleInput").value="";$("file").value="";fileName="";$("preview").hidden=true;$("importError").textContent="";$("importDialog").showModal()};
+$("file").onchange=async()=>{const f=$("file").files[0];if(!f)return;try{if(f.size>2000000)throw Error("ファイルは2MBまでです。");fileName=f.name;$("json").value=await f.text();previewImport()}catch(e){$("importError").textContent=e.message}};
+function previewImport(){try{const raw=$("json").value;if(raw.length>2000000)throw Error("JSONは2MBまでです。");const d=parseDeck(raw,$("titleInput").value,fileName);$("preview").hidden=false;$("preview").textContent=d.cards.length+"枚 · "+d.cards[0].english+" → "+d.cards[0].japanese;$("importError").textContent="";return d}catch(e){$("preview").hidden=true;$("importError").textContent="JSONを確認してください："+e.message;return null}}
+$("validate").onclick=previewImport;
+$("saveDeck").onclick=()=>{const d=previewImport();if(!d)return;const deck={...d,id:crypto.randomUUID(),created_at:new Date().toISOString()};try{writeStorage(DECK_KEY,[deck,...localDecks]);localDecks=[deck,...localDecks];active=deck.id;renderDeck();$("importDialog").close();notice(d.cards.length+"枚を端末に追加しました");window.scrollTo(0,0)}catch(e){$("importError").textContent="端末に保存できませんでした。空き容量を確認してください。"}};
+async function api(path,{method="GET",body,token,prefer}={}){let headers={apikey:API_KEY,"Content-Type":"application/json"};if(token)headers.Authorization="Bearer "+token;if(prefer)headers.Prefer=prefer;const res=await fetch(URL_BASE+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});let data=null;try{data=await res.json()}catch{}if(!res.ok)throw Object.assign(Error(data?.msg||data?.message||data?.error_description||"通信に失敗しました（"+res.status+"）"),{status:res.status});return data}
+function saveSession(s){session=s;writeStorage(SESSION_KEY,s)}
+function setSession(s){saveSession(s?.access_token?{access_token:s.access_token,refresh_token:s.refresh_token,expires_at:s.expires_at||Math.floor(Date.now()/1000)+(s.expires_in||3600),user:s.user}:null)}
+async function access(){if(!session)throw Error("ログインしてください。");if(session.expires_at<Date.now()/1000+60){try{setSession(await api("/auth/v1/token?grant_type=refresh_token",{method:"POST",body:{refresh_token:session.refresh_token}}))}catch(e){if(e.status===400||e.status===401){setSession(null);cloudDecks=[];renderDeck();cloudUI()}throw e}}return session.access_token}
+async function getCloud(){const token=await access();const rows=await api("/rest/v1/vocabulary_decks?select=id,title,cards,created_at&order=created_at.desc",{token});cloudDecks=Array.isArray(rows)?rows:[];renderDeck()}
+function cloudUI(){$("authPanel").hidden=!!session;$("syncPanel").hidden=!session;$("cloudBtn").textContent=session?"同期 ✓":"同期";$("account").textContent=session?.user?.email||"ログイン済み"}
+function setBusy(v){busy=v;["signup","login","sync","logout"].forEach(id=>$(id).disabled=v)}
+async function cloudTask(task){if(busy)return;setBusy(true);$("cloudError").textContent="";try{await task()}catch(e){$("cloudError").textContent=e.message||"通信に失敗しました。"}finally{setBusy(false);cloudUI()}}
+$("cloudBtn").onclick=()=>{cloudUI();$("cloudError").textContent="";$("cloudDialog").showModal();if(session)cloudTask(getCloud)};
+async function authenticate(signup){const email=$("email").value.trim(),password=$("password").value;if(!email||password.length<6)throw Error("メールアドレスと6文字以上のパスワードを入力してください。");const s=await api(signup?"/auth/v1/signup":"/auth/v1/token?grant_type=password",{method:"POST",body:{email,password}});$("password").value="";if(!s?.access_token){$("cloudError").textContent="確認メールが送信されました。メールで認証してから、この画面でログインしてください。";return}setSession(s);await getCloud();notice("ログインしました")}
+$("signup").onclick=()=>cloudTask(()=>authenticate(true));$("login").onclick=()=>cloudTask(()=>authenticate(false));
+$("sync").onclick=()=>cloudTask(async()=>{const token=await access();await getCloud();const loaded=new Set(cloudDecks.map(d=>d.id));const pending=localDecks.filter(d=>!loaded.has(d.id));for(const d of pending){await api("/rest/v1/vocabulary_decks",{method:"POST",token,body:{id:d.id,title:d.title,cards:d.cards,created_at:d.created_at},prefer:"return=minimal"})}await getCloud();notice("同期しました（"+pending.length+"件追加）")});
+$("logout").onclick=()=>cloudTask(async()=>{try{await api("/auth/v1/logout",{method:"POST",token:session.access_token})}finally{setSession(null);cloudDecks=[];active=localDecks[0]?.id||"sample";renderDeck();notice("ログアウトしました")}});
+renderDeck();cloudUI();if(session)getCloud().catch(()=>notice("クラウドを読み込めません。同期から再試行できます。"));
+</script></body></html>
